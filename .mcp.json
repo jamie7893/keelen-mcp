@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "keelen": {
+      "type": "http",
+      "url": "https://keelen.ai/claude/mcp"
+    }
+  }
+}

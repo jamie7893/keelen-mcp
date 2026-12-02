@@ -1,0 +1,28 @@
+{
+  "name": "keelen",
+  "displayName": "Keelen",
+  "version": "1.0.0",
+  "description": "Connect a GitHub repo, file requests in plain language, track status, roadmap and shipped work, clear blockers, and run security, legal-exposure and control-gap reviews on Keelen's hosted MCP server.",
+  "author": {
+    "name": "Keelen",
+    "url": "https://keelen.ai/"
+  },
+  "homepage": "https://keelen.ai/",
+  "repository": "https://github.com/jamie7893/keelen-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "ai-agents",
+    "autonomous-agents",
+    "developer-tools",
+    "claude",
+    "claude-code",
+    "github"
+  ],
+  "icon": "./assets/keelen-logo-512.png",
+  "documentationUrl": "https://github.com/jamie7893/keelen-mcp#readme",
+  "supportUrl": "https://keelen.ai/support/",
+  "privacyPolicyUrl": "https://keelen.ai/privacy/",
+  "termsOfServiceUrl": "https://keelen.ai/terms/"
+}
