@@ -1,5 +1,7 @@
 # keelen-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jamie7893-keelen-mcp-d36bce96/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jamie7893-keelen-mcp-d36bce96)
+
 **Keelen runs Claude Code, Codex, GLM, Kimi or Grok on the backlog in your
 GitHub repository and opens pull requests for you to review.**
 
